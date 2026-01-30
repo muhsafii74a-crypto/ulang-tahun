@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Selamat Ulang Tahun ❤️</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      color: #333;
+      text-align: center;
+    }
+
+    .container {
+      padding: 60px 20px;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+      color: #fff;
+    }
+
+    h2 {
+      font-weight: normal;
+      color: #fff;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 20px;
+      padding: 30px;
+      margin-top: 30px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    .photo {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+
+    /* GIF TENOR */
+    .tenor-wrapper {
+      display: none;
+      max-width: 180px;
+      margin: 10px auto 20px;
+      animation: bounceIn 1s ease;
+    }
+
+    @keyframes bounceIn {
+      0% { opacity: 0; transform: scale(0.3); }
+      50% { opacity: 1; transform: scale(1.05); }
+      70% { transform: scale(0.9); }
+      100% { transform: scale(1); }
+    }
+
+    button {
+      background: #ff5e7e;
+      border: none;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 25px;
+      font-size: 1rem;
+      cursor: pointer;
+      margin: 8px;
+    }
+
+    button:hover {
+      background: #ff3f66;
+    }
+
+    .message {
+      display: none;
+      margin-top: 20px;
+      font-size: 1.1rem;
+      line-height: 1.6;
+      animation: fadeIn 1.2s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    footer {
+      margin-top: 40px;
+      color: #fff;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- 🎵 MUSIK -->
+  <audio id="bgMusic" loop preload="auto">
+    <source src="Music/a.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="container">
+    <h1>🎉 Selamat Ulang Tahun 🎉</h1>
+    <h2>Sayangg 💕</h2>
+
+    <div class="card">
+      <img src="Image/b.jpg" alt="Foto Pasangan" class="photo" />
+
+      <!-- 🧸 GIF TENOR (NAILONG) -->
+      <div class="tenor-wrapper" id="bonekaTenor">
+        <div class="tenor-gif-embed"
+          data-postid="8444999958589952534"
+          data-share-method="host"
+          data-aspect-ratio="0.964444"
+          data-width="100%">
+        </div>
+      </div>
+
+      <p>
+        Hari ini adalah hari istimewa, karena hari ini adalah hari lahirmu,
+        manusia yang punya tempat spesial di hati ini 🤍
+      </p>
+
+      <button onclick="showMessage()">💌 Klik Pesan Rahasia</button>
+      <button onclick="toggleMusic()">🎵 Mainkan / Pause Lagu</button>
+
+      <div class="message" id="secretMessage">
+        <p>
+          Selamat ulang tahun yaa, semoga panjang umur,
+          apa yang kamu semogakan tersemogakan,
+          sehat selalu dan dimudahkan segala urusan ❤️
+        </p>
+        <p>
+          Maaf ya kalo aku banyak salah dan kurangnya,
+          terima kasih atas semua usaha dan perhatianmu.
+          Jaga kesehatan dan semangat terus 🤍
+        </p>
+        <p>
+          Selamat ulang tahun cantik 💖  
+          Kadonya menyusul ya... hehehe 😄
+        </p>
+      </div>
+    </div>
+
+    <footer>
+      Dibuat dengan sepenuh hati.. hehehe 💖  
+      <br>Dari : <strong>محمد شافعي</strong>
+    </footer>
+  </div>
+
+  <script>
+    const music = document.getElementById("bgMusic");
+
+    function showMessage() {
+      document.getElementById("secretMessage").style.display = "block";
+      document.getElementById("bonekaTenor").style.display = "block";
+      music.play();
+    }
+
+    function toggleMusic() {
+      if (music.paused) {
+        music.play();
+      } else {
+        music.pause();
+      }
+    }
+  </script>
+
+  <!-- SCRIPT TENOR (WAJIB) -->
+  <script async src="https://tenor.com/embed.js"></script>
+
+</body>
+</html>
